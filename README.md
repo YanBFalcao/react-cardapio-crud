@@ -1,46 +1,36 @@
-# React + TypeScript + Vite + Node.js
+# 🍽️ Cardápio Digital — Front-end em React e TypeScript
 
-Este exercício foi criado com orientação de vídeos do YouTube. O mesmo é a aplicação Front-End do exercício do repositório "JAVA-API-REST-Cardapio". Com ela, é possível acessar via, visão cliente, validar operações de requisição de endpoints. 
+## 📋 Início
 
-Vídeos (Canal YouTube): @kipperdev
-- Vídeo 1: https://www.youtube.com/watch?v=lUVureR5GqI
-- Vídeo 2: https://www.youtube.com/watch?v=WHruc3_2z68
+| Campo | Informação |
+| :--- | :--- |
+| **Autor da Documentação** | Yan Falcão |
+| **Data de Conclusão** | 2024-02-09 |
+| **Título** | React + TypeScript + Vite + Node.js (Cardápio) |
 
-O exercício está relacionado as linguagens:
+## 📝 Resumo
 
-- REACT
-- TypeScript;
-- JavaScript;
-- CSS;
-- JAVA;
-- MySQL.
+Aplicação Front-end desenvolvida em **React**, **TypeScript** e **Vite** para consumir uma API REST de cardápio (complementar ao back-end em Java/Spring), permitindo visualizar itens, cadastrar, atualizar e remover registros com feedback visual por *toasts* e recarregamento de estado.
 
-O exercício possui:
+## 🧱 Stack & Estrutura
 
-- Front-end em REACT do exercício "JAVA-API-REST-Cardapio" realizado anteriormente;
-- Requisição de back-end por meio de hook criado, utilizando endpoint criado na API; 
-- Função card para expor e importar informações .CSS para melhor view de Front End;
-- Importação e instalação de pacotes (serão descritos após) para utilizar métodos para importar dados;
-- Reload instantâneo.
+* **Stack:** React, TypeScript, Vite, CSS (`foods.sql` incluído para referência de base)
+* `src/components/card/` — exibição dos cards de itens (`card.tsx`, `card.css`)
+* `src/components/create-modal/`, `update-modal/`, `delete-modal/` — fluxos de criação, edição e exclusão
+* `src/hooks/` — hooks de consulta e mutação (`useFoodData.ts`, `useFoodDataMutate*.ts`)
+* `src/interface/` — tipagens (`FoodData.tsx`, `FoodDataId.tsx`, `FoodDataUpdate.tsx`)
 
-Atualizado em 31/01/2024
- - Finalizado adição de opção POST para usuário realizar inserção de novos itens no programa.
+## 🔍 Principais pontos levantados
 
-Atualizado em 04/02/2024
- - Adicionado e finalizado opções de UPDATE e DELETE para usuário do programa realizar operações com sucesso.
+* Operações completas de CRUD no front-end (POST, UPDATE e DELETE) conectadas aos hooks de requisição.
+* Feedback de status ao usuário com mensagens *toast* conforme o retorno HTTP (incluindo resgate de ID no cadastro).
+* Separação clara entre componentes de interface, modais, hooks de dados e contratos TypeScript.
 
-Atualizado em 07/02/2024
- - Melhorado hooks em situações de aviso/retorno ao usuário do programa com mensagens toasts, apropriadas com o tipo de retorno da requisição. Se igual a 200, retornará um toast informando que houve uma requisição com sucesso, se não, retornará um toast error informando ao usuário para realizar ajuste na operação, em relação aos dados inseridos, atualizados, etc.
+## 🛠️ Programas e outros utilizados
 
-Atualizado em 08/02/2024
- - Adicionado, para auxílio ao desenvolvedor, resgate de ID do item cadastrado no banco de dados para o Front End.
+* **Vite + React + TypeScript** — build, tipagem e componentização
+* **Node.js / npm** — gerenciamento de dependências e scripts (`package.json`)
+* **Back-end complementar:** API REST em Java (referenciada no histórico do projeto como `JAVA-API-REST-Cardapio`) e MySQL/SQL (`foods.sql`)
 
-Finalizado em 09/02/2024
- - Projeto finalizado em 09/02/2024 para inicio de outros projetos.
-
-Atenciosamente,
-
-Yan B. Falcão
-
-Imagens do programa abaixo:
+## 🖼️ Imagens e Vídeos
 ![image](https://github.com/YanBFalcao/REACT-Cardapio/assets/56008873/784a739a-7541-4208-85cc-9a527656e851)
