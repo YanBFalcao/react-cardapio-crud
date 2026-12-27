@@ -31,6 +31,9 @@ Aplicação Front-end desenvolvida em **React**, **TypeScript** e **Vite** para 
 * **Vite + React + TypeScript** — build, tipagem e componentização
 * **Node.js / npm** — gerenciamento de dependências e scripts (`package.json`)
 * **Back-end complementar:** API REST em Java (referenciada no histórico do projeto como `JAVA-API-REST-Cardapio`) e MySQL/SQL (`foods.sql`)
+* **Vídeos orientação/referência (Canal YouTube): @kipperdev**
+  * Vídeo 1: https://www.youtube.com/watch?v=IUVureR5Gql
+  * Vídeo 2: https://www.youtube.com/watch?v=WHruc3_2z68
 
 ## 🖼️ Imagens e Vídeos
 ![image](https://github.com/YanBFalcao/REACT-Cardapio/assets/56008873/784a739a-7541-4208-85cc-9a527656e851)
